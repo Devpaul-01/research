@@ -11,7 +11,7 @@ business-opportunity research prompt.
 
 ### 1. Personal Productivity & Time Management
 
--   Scheduling
+-   Scheduling — 🔄 CURRENTLY WORKING ON (started 2026-12-01)
 -   Task overload
 -   Procrastination
 -   Routine management
