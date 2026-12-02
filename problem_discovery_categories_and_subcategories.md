@@ -13,7 +13,7 @@ business-opportunity research prompt.
 
 -   Scheduling — ✅ RESEARCHED (2026-12-02)
 -   Task overload — ✅ RESEARCHED (2026-12-02)
--   Procrastination
+-   Procrastination — 🔄 CURRENTLY WORKING ON (started 2026-12-02)
 -   Routine management
 -   Planning
 -   Focus
