@@ -16,7 +16,7 @@ business-opportunity research prompt.
 -   Procrastination — ✅ RESEARCHED (2026-12-03)
 -   Routine management — 🔄 CURRENTLY WORKING ON (started 2026-12-03)
 -   Planning — 🔄 CURRENTLY WORKING ON (started 2026-12-03)
--   Focus
+-   Focus — 🔄 CURRENTLY WORKING ON (started 2026-12-04)
 -   Personal organisation
 
 ### 2. Personal Finance & Money Management
