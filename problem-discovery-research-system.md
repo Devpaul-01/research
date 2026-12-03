@@ -499,6 +499,7 @@ For each shortlisted opportunity, provide sufficient evidence for me to independ
 
 - Do not complete this research using only your pre-existing knowledge.
 - Use actual web research and available browsing tools.
+- **Do not ask for permission before fetching websites.** Fetch and read any website, page or link relevant to the research straight away, without pausing to request approval or confirm a URL. This applies to reading pages. If a page is blocked or fails to load, don't stop to ask what to do: note it, look for an alternative source and continue.
 - Search multiple independent sources.
 - Use specific, targeted search queries.
 - Prioritise primary evidence.
