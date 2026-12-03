@@ -15,7 +15,7 @@ business-opportunity research prompt.
 -   Task overload — ✅ RESEARCHED (2026-12-02)
 -   Procrastination — 🔄 CURRENTLY WORKING ON (started 2026-12-02)
 -   Routine management — 🔄 CURRENTLY WORKING ON (started 2026-12-03)
--   Planning
+-   Planning — 🔄 CURRENTLY WORKING ON (started 2026-12-03)
 -   Focus
 -   Personal organisation
 
