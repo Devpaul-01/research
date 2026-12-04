@@ -21,7 +21,7 @@ business-opportunity research prompt.
 
 ### 2. Personal Finance & Money Management
 
--   Budgeting
+-   Budgeting — 🔄 CURRENTLY WORKING ON (started 2026-12-04)
 -   Saving
 -   Bills
 -   Debt management
