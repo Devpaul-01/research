@@ -17,7 +17,7 @@ business-opportunity research prompt.
 -   Routine management — ✅ RESEARCHED (2026-12-04)
 -   Planning — 🔄 CURRENTLY WORKING ON (started 2026-12-03)
 -   Focus — 🔄 CURRENTLY WORKING ON (started 2026-12-04)
--   Personal organisation
+-   Personal organisation — 🔄 CURRENTLY WORKING ON (started 2026-12-04)
 
 ### 2. Personal Finance & Money Management
 
