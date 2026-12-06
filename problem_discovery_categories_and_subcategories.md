@@ -24,7 +24,7 @@ business-opportunity research prompt.
 -   Budgeting — ✅ RESEARCHED (2026-12-04)
 -   Saving — 🔄 CURRENTLY WORKING ON (started 2026-12-05)
 -   Bills — 🔄 CURRENTLY WORKING ON (started 2026-12-05)
--   Debt management
+-   Debt management — 🔄 CURRENTLY WORKING ON (started 2026-12-06)
 -   Financial planning
 -   Spending tracking
 
