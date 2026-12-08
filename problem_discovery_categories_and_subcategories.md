@@ -30,7 +30,7 @@ business-opportunity research prompt.
 
 ### 3. Food, Cooking & Grocery Management
 
--   Meal planning
+-   Meal planning — 🔄 CURRENTLY WORKING ON (started 2026-12-08)
 -   Food waste
 -   Grocery prices
 -   Shopping
