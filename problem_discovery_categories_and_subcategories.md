@@ -32,7 +32,7 @@ business-opportunity research prompt.
 
 -   Meal planning — 🔄 CURRENTLY WORKING ON (started 2026-12-08)
 -   Food waste — 🔄 CURRENTLY WORKING ON (started 2026-12-08)
--   Grocery prices
+-   Grocery prices — 🔄 CURRENTLY WORKING ON (started 2026-12-08)
 -   Shopping
 -   Nutrition organisation
 -   Cooking workflows
