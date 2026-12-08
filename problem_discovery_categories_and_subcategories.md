@@ -25,7 +25,7 @@ business-opportunity research prompt.
 -   Saving — 🔄 CURRENTLY WORKING ON (started 2026-12-05)
 -   Bills — 🔄 CURRENTLY WORKING ON (started 2026-12-05)
 -   Debt management — 🔄 CURRENTLY WORKING ON (started 2026-12-06)
--   Financial planning
+-   Financial planning — 🔄 CURRENTLY WORKING ON (started 2026-12-08)
 -   Spending tracking
 
 ### 3. Food, Cooking & Grocery Management
