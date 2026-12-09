@@ -34,7 +34,7 @@ business-opportunity research prompt.
 -   Food waste — 🔄 CURRENTLY WORKING ON (started 2026-12-08)
 -   Grocery prices — 🔄 CURRENTLY WORKING ON (started 2026-12-08)
 -   Shopping — 🔄 CURRENTLY WORKING ON (started 2026-12-09)
--   Nutrition organisation
+-   Nutrition organisation — 🔄 CURRENTLY WORKING ON (started 2026-12-09)
 -   Cooking workflows
 
 ### 4. Home Management & Household Operations
